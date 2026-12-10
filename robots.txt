@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://pawancoding.github.io/toolsathi/sitemap.xml
